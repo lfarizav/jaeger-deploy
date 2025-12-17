@@ -1,4 +1,20 @@
-# Jaeger Deploy
+<table style="border-collapse: collapse; border: none;">
+  <tr style="border-collapse: collapse; border: none;">
+    <td style="border-collapse: collapse; border: none;">
+      <a href="http://www.openairinterface.org/">
+         <img src="https://gitlab.eurecom.fr/uploads/-/system/user/avatar/716/avatar.png?width=800" alt="" border=3 height=50 width=50>
+         </img>
+      </a>
+    </td>
+    <td style="border-collapse: collapse; border: none; vertical-align: center;">
+      <b><font size = "5">Jaeger Deploy</font></b>
+    </td>
+  </tr>
+</table>
+
+# Author
+**Luis Felipe Ariza Vesga** 
+emails: lfarizav@gmail.com, lfarizav@unal.edu.co
 
 Jaeger distributed tracing deployment for Keptn observability.
 
@@ -34,3 +50,10 @@ Jaeger UI is accessible at:
 Keptn is configured to send traces to Jaeger collector at:
 - `jaeger-collector.jaeger.svc.cluster.local:14250` (gRPC)
 # jaeger-deploy
+## 📄 License
+
+See LICENSE file for details.
+
+---
+
+**Made it with ❤️ by Beanters using GitOps**
