@@ -7,5 +7,5 @@ metadata:
 spec:
   interval: 5m0s
   ref:
-    branch: 5g
+    branch: kubecon
   url: https://github.com/lfarizav/jaeger-deploy
